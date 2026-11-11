@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useRef, useEffect } from 'react';
+import { Linkedin } from 'lucide-react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
@@ -95,9 +96,18 @@ export default function Footer() {
         {/* Bottom */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="font-body text-xs text-[rgba(254,252,247,0.4)]">
-            &copy; 2025 AURA. All rights reserved.
+            &copy; 2025 Daniel.Dev. All rights reserved.
           </p>
           <div className="flex items-center gap-6">
+            <a
+              href="https://www.linkedin.com/in/daniel-agono-05851a439"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="LinkedIn"
+              className="flex items-center justify-center rounded-full border border-[rgba(254,252,247,0.25)] p-2 text-[var(--ivory)] transition-opacity hover:opacity-70"
+            >
+              <Linkedin size={18} />
+            </a>
             <span className="font-body text-sm text-[var(--ivory)] cursor-pointer hover:opacity-70 transition-opacity">
               Instagram
             </span>
