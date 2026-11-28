@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom';
 import { useRef, useEffect } from 'react';
-import { Linkedin } from 'lucide-react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
@@ -98,22 +97,34 @@ export default function Footer() {
           <p className="font-body text-xs text-[rgba(254,252,247,0.4)]">
             &copy; 2025 Daniel.Dev. All rights reserved.
           </p>
-          <div className="flex items-center gap-6">
+          <div className="flex items-center gap-3">
             <a
               href="https://www.linkedin.com/in/daniel-agono-05851a439"
               target="_blank"
               rel="noreferrer"
               aria-label="LinkedIn"
-              className="flex items-center justify-center rounded-full border border-[rgba(254,252,247,0.25)] p-2 text-[var(--ivory)] transition-opacity hover:opacity-70"
+              className="flex h-9 w-9 items-center justify-center rounded-full border border-[rgba(254,252,247,0.25)] transition-colors hover:border-[var(--ivory)]"
             >
-              <Linkedin size={18} />
+              <img src="/linkedin.svg" alt="" className="h-[18px] w-[18px]" />
             </a>
-            <span className="font-body text-sm text-[var(--ivory)] cursor-pointer hover:opacity-70 transition-opacity">
-              Instagram
-            </span>
-            <span className="font-body text-sm text-[rgba(254,252,247,0.6)] cursor-pointer hover:opacity-70 transition-opacity">
-              Pinterest
-            </span>
+            <a
+              href="https://www.upwork.com/freelancers/~0120b22cb036cd839c?mp_source=share"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Upwork"
+              className="flex h-9 w-9 items-center justify-center rounded-full border border-[rgba(254,252,247,0.25)] transition-colors hover:border-[var(--ivory)]"
+            >
+              <img src="/upwork.svg" alt="" className="h-[18px] w-[18px]" />
+            </a>
+            <a
+              href="https://github.com/1Daniel5"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="GitHub"
+              className="flex h-9 w-9 items-center justify-center rounded-full border border-[rgba(254,252,247,0.25)] transition-colors hover:border-[var(--ivory)]"
+            >
+              <img src="/github.svg" alt="" className="h-[18px] w-[18px]" />
+            </a>
           </div>
         </div>
       </div>
